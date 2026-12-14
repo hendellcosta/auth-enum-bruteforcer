@@ -8,10 +8,10 @@ clean_url = target_url_input.strip().rstrip("/")
 TARGET_URL = clean_url if clean_url.endswith("/login") else f"{clean_url}/login"
 
 
-with open("usernames.txt") as f:
+with open("wordlists/usernames.txt") as f:
     usernames = [line.strip() for line in f if line.strip()]
 
-with open("passwords.txt") as f:
+with open("wordlists/passwords.txt") as f:
     passwords = [line.strip() for line in f if line.strip()]
 
 # --- Enumerate Valid Username ---
