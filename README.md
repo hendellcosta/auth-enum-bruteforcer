@@ -14,6 +14,6 @@ A lightweight Python CLI utility built to automate username enumeration and cred
 
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/auth-enum-bruteforcer.git](https://github.com/YOUR-USERNAME/auth-enum-bruteforcer.git)
+   git clone [https://github.com/hendellcosta/auth-enum-bruteforcer.git](https://github.com/hendellcosta/auth-enum-bruteforcer.git)
    cd auth-enum-bruteforcer
    pip install -r requirements.txt
